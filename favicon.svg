@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0B1416"/>
-      <stop offset="100%" stop-color="#132224"/>
+    <linearGradient id="kbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070B0E"/>
+      <stop offset="100%" stop-color="#0F1B18"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#34D369"/>
-      <stop offset="100%" stop-color="#1EAB3B"/>
+    <linearGradient id="kbadge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="55%" stop-color="#1EAB3B"/>
+      <stop offset="100%" stop-color="#2E6659"/>
     </linearGradient>
   </defs>
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#bg)" stroke="#1EAB3B" stroke-width="2.5"/>
-  <polygon points="32,9 51,20 51,44 32,55 13,44 13,20" fill="none" stroke="#1EAB3B" stroke-opacity="0.22" stroke-width="1.5"/>
-  <path d="M21 46 L30.2 18 H33.8 L43 46 H37.4 L35.4 39.2 H28.6 L26.6 46 Z M29.9 34.4 H34.1 L32 27.1 Z" fill="#FFFFFF"/>
-  <circle cx="46" cy="18" r="4" fill="url(#accent)"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#kbg)" stroke="#34D399" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="10" y="10" width="44" height="44" rx="12" fill="url(#kbadge)"/>
+  <path d="M22.5 43.5 L30.2 20.5 H33.8 L41.5 43.5 H36.4 L34.7 38 H29.3 L27.6 43.5 Z M30.4 33.8 H33.6 L32 28.1 Z" fill="#FFFFFF"/>
+  <circle cx="50" cy="14" r="4" fill="#38BDF8"/>
 </svg>
